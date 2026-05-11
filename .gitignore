@@ -31,6 +31,9 @@ doc_analysis_*.txt
 report_*.txt
 workflow_*.txt
 
+# Claude Code local config
+.claude/
+
 # IDE / OS
 .vscode/
 .idea/

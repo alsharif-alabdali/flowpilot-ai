@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(sed -i 's|├── utils.py                # PDF text extraction, word count, file size helpers|├── workflow_engine.py      # Orchestrator that wraps AIEngine into a clean result dict\\\\n├── utils.py                # PDF text extraction, word count, file size helpers|' \"/c/Users/Dell/Desktop/AI Workflow Automation Platform/flowpilot-ai/README.md\")",
-      "Bash(sed -i 's|│   └── sample_sales.csv    # Clean 60-row sales dataset \\(Month × Category × Sales × Profit\\)|│   ├── sample_sales.csv    # 60-row sales dataset \\(Month × Category × Sales × Profit\\)\\\\n│   └── sample_report.txt   # Sample business report for Document Intelligence testing|' \"/c/Users/Dell/Desktop/AI Workflow Automation Platform/flowpilot-ai/README.md\")"
-    ]
-  }
-}
